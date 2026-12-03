@@ -16,14 +16,21 @@ public class Vacanze2 {
 	}
 	
 	public void mostraGiorniVacanze() {
-        int indice = anniDiServizio; // dichiaro la variabile indice, e assegno direttamente in essa il valore degli anni di servizio, così i giorni delle vacanze prenderanno direttamente il valore dal loro indice array
-        
-        if (indice > 5) {
-            indice = 6; // se gli anni di servizio saranno maggiori di 5, devo prevedere anche quelli fuori dall'indice massimo di array, e quindi assegno direttamente 6
-        }
-        
-        // stampo i giorni di ferie spettanti in base agli anni di servizio
-        System.out.println("Giorni di vacanza: " + giorniVacanze[indice]);
+		
+		if (anniDiServizio < 0) {
+			System.out.println("Valore non valido: gli anni di servizio non possono essere negativi."); // escludo tutti i valori negativi alla variabile anniDiServizio perché non può esserlo
+		} else {
+			int indice = anniDiServizio; // dichiaro la variabile indice, e assegno direttamente in essa il valore degli anni di servizio, così i giorni delle vacanze prenderanno direttamente il valore dal loro indice array
+			
+			 if (indice > 5) {
+				 indice = 6; // se gli anni di servizio saranno maggiori di 5, devo prevedere anche quelli fuori dall'indice massimo di array, e quindi assegno direttamente 6
+			 }
+		        
+		        // stampo i giorni di ferie spettanti in base agli anni di servizio
+		        System.out.println("Giorni di vacanza: " + giorniVacanze[indice]);
+		        
+		}
+         
     }
 	
 	

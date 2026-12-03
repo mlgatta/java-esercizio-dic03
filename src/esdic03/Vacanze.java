@@ -14,7 +14,9 @@ public class Vacanze {
 	
 	// stampo i giorni di ferie spettanti in base agli anni di servizio (con If/Else)
 	public void mostraGiorniVacanze() {
-		if (anniDiServizio < 1) {
+		if (anniDiServizio < 0) {
+			System.out.println("Valore non valido: gli anni di servizio non possono essere negativi."); // escludo tutti i valori negativi alla variabile anniDiServizio perché non può esserlo
+		} else if (anniDiServizio < 1) {
 			System.out.println("Giorni di vacanza: " + giorniVacanze[0]);
 		} else if (anniDiServizio >= 1 && anniDiServizio <= 3) {
 			System.out.println("Giorni di vacanza: " + giorniVacanze[1]);
